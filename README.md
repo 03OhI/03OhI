@@ -12,12 +12,12 @@
 
 ## 프로젝트
 
-- **모아 · 장학금 공고 검색 및 조건 확인**  
+- **[모아 · 장학금 공고 검색 및 조건 확인](https://app.notion.com/p/417bc08793e280f98e05cda45e122da9)**  
   RAG, SQL 데이터 처리, 백엔드 LLM 연동을 맡았습니다. 임베딩 요청이 실패하면 BM25로 전환하고, 답변에 표시된 인용문이 공고 원문 조각에 실제로 있는지 대조했습니다. [SUMTECH 2026 우수상 · 구황작물 팀](https://ax.chosun.ac.kr/main/menu?bwrite_id=VZyTlz6nV1W4&do=view&gc=934NPWN)
-- **TMTI · 팀 협업 패턴과 퀘스트 추천**  
+- **[TMTI · 팀 협업 패턴과 퀘스트 추천](https://app.notion.com/p/417bc08793e2807599fac01c6883598d)**  
   팀 패턴 검색과 퀘스트 로직을 구현했습니다. 18개 질의에서 TF-IDF와 KURE-v1을 비교했고, 최종 서비스에서는 규칙 엔진이 이미 계산한 패턴 ID로 설명을 직접 조회했습니다. [코드](https://github.com/03OhI/TMTI)
-- **지식그래프 임베딩** · PyKEEN으로 TransE·RotatE·ComplEx를 학습하고 MRR과 Hits@10으로 링크 예측을 비교했습니다. [실험 코드](https://github.com/03OhI/knowledge-graph-embedding)
-- **산불 영상 탐지** · YOLO 기반 모델을 학습하고, 같은 영상 프레임의 전체 화면과 확대 영역에서 먼 연기가 검출되는지 비교했습니다. [시연 코드와 가중치](https://github.com/03OhI/wildfire-detection)
+- **[지식그래프 임베딩](https://app.notion.com/p/356bc08793e28047a6e0d10c54a07d77)** · PyKEEN으로 TransE·RotatE·ComplEx를 학습하고 MRR과 Hits@10으로 링크 예측을 비교했습니다. [실험 코드](https://github.com/03OhI/knowledge-graph-embedding)
+- **[산불 영상 탐지](https://app.notion.com/p/418bc08793e280b5acb6ff021de1012c)** · YOLO 기반 모델을 학습하고, 같은 영상 프레임의 전체 화면과 확대 영역에서 먼 연기가 검출되는지 비교했습니다. [시연 코드와 가중치](https://github.com/03OhI/wildfire-detection)
 
 ## 관심 분야 및 도구
 
